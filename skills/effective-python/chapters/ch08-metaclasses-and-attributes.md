@@ -62,3 +62,6 @@ Python's attribute and class-construction hooks are powerful enough to reshape A
 - **Ch 7**: Class design should stay simple before adding magic hooks.
 - **Ch 10**: Dynamic features need robust errors and debugging support.
 - **Ch 14**: Surprising class behavior makes public APIs harder to collaborate on.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_058.py` through `item_066.py`.

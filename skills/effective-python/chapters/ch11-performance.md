@@ -63,3 +63,6 @@ Python performance work should begin with measurement, then use the smallest tar
 - **Ch 3**: Iterator pipelines can reduce memory and work.
 - **Ch 9**: Concurrency is not the same as CPU performance.
 - **Ch 12**: Data-structure choice often beats low-level optimization.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_092.py` through `item_099.py`.

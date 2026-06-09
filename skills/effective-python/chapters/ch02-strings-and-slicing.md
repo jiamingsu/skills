@@ -56,3 +56,6 @@ Text and sequence handling are everywhere in Python, so keep boundaries explicit
 - **Ch 1**: Readable slicing and formatting are central Pythonic idioms.
 - **Ch 10**: Clear `repr` and error strings improve exception diagnostics.
 - **Ch 12**: Sequence operations and sorted data structures rely on predictable ordering.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_010.py` through `item_016.py`.

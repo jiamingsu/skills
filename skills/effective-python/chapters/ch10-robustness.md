@@ -66,3 +66,6 @@ Robust Python programs make failure paths explicit, keep cleanup reliable, and p
 - **Ch 5**: Function failure strategy is part of API design.
 - **Ch 9**: Concurrent failures need clear ownership and reporting.
 - **Ch 13**: Tests should verify failure behavior and warnings.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_080.py` through `item_091.py`.

@@ -58,3 +58,6 @@ Python iteration is a shared abstraction across containers, files, generators, a
 - **Ch 6**: Generators deepen the iterator model.
 - **Ch 12**: `deque`, `heapq`, and sorted tools often pair with iterator pipelines.
 - **Ch 13**: Iterator edge cases need integration-style tests.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_017.py` through `item_024.py`.

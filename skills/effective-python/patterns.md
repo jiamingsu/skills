@@ -67,7 +67,7 @@
 
 ## Integration-First Testing
 **When to use**: Dynamic components must interoperate.  
-**How**: Prefer integration tests for contracts, unit tests for focused edges, mocks at dependency boundaries, and setup/teardown for isolation.  
+**How**: Prefer `pytest` for new tests, add `hypothesis` when behavior has broad input spaces and stable invariants, use integration tests for contracts, unit tests for focused edges, fixtures for setup, parametrization for repeated cases, and monkeypatch/mocks at dependency boundaries.  
 **Trade-offs**: Integration tests can be slower but catch Python-specific runtime mismatches.
 
 ## Gradual Typing Boundary

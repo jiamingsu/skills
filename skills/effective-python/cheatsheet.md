@@ -79,10 +79,15 @@
 ## Testing And Collaboration
 | Need | Prefer |
 |---|---|
-| Related behavior | `unittest.TestCase` or equivalent grouping |
+| Related behavior | `pytest` test functions/classes |
+| Reusable setup | `pytest` fixtures |
+| Data-driven checks | `pytest.mark.parametrize` |
+| Broad input space | `hypothesis` property tests |
+| Known bug | Example-based regression test |
 | Component compatibility | Integration tests |
-| Complex dependency | Encapsulate boundary, then mock/patch there |
-| Float checks | `assertAlmostEqual` |
+| Complex dependency | Encapsulate boundary, then fixture/monkeypatch/mock there |
+| Expected exceptions | `pytest.raises` |
+| Float checks | `pytest.approx` |
 | Runtime inspection | `pdb` / `breakpoint()` |
 | Memory investigation | `tracemalloc` |
 | Shared dependency state | Virtual environment |

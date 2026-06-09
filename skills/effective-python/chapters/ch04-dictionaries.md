@@ -53,3 +53,6 @@ Dictionaries are Python's core bookkeeping structure, but readable and maintaina
 - **Ch 7**: Dataclasses and polymorphism give structure to dictionary-heavy data.
 - **Ch 8**: Attribute customization can support mapping-like behavior, but use it sparingly.
 - **Ch 12**: Performance-sensitive mapping and queue choices need data-structure awareness.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_025.py` through `item_029.py`.

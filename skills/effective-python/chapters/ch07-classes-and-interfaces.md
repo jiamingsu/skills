@@ -64,3 +64,6 @@ Use classes when they clarify state, behavior, and interfaces; keep simple behav
 - **Ch 4**: Classes replace deeply nested dictionary schemas.
 - **Ch 8**: Attribute and metaclass features extend class behavior.
 - **Ch 14**: Stable public APIs depend on clear interfaces.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_048.py` through `item_057.py`.

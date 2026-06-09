@@ -80,3 +80,6 @@ Python collaboration is API stewardship: isolate dependencies, document behavior
 - **Ch 5**: Function signatures and exceptions are public collaboration surfaces.
 - **Ch 10**: Root exceptions, warnings, and traceback clarity support robust APIs.
 - **Ch 13**: Tests and static analysis complement each other.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_116.py` through `item_125`.

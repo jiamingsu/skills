@@ -65,3 +65,6 @@ Python's standard library contains optimized, battle-tested structures for commo
 - **Ch 4**: Dictionary and container choices shape data modeling.
 - **Ch 11**: Data-structure fit is often the highest-leverage optimization.
 - **Ch 13**: Serialization and precision behavior need regression tests.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_100.py` through `item_107.py`.

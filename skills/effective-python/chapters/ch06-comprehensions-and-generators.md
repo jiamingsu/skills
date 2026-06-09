@@ -58,3 +58,6 @@ Comprehensions and generators let you express transformations compactly and lazi
 - **Ch 3**: Iteration protocols are the foundation.
 - **Ch 10**: Resource cleanup around generators needs careful ownership.
 - **Ch 13**: Generator behavior often needs edge-case and integration tests.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_040.py` through `item_047.py`.

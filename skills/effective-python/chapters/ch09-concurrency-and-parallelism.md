@@ -66,3 +66,6 @@ Concurrency improves structure and responsiveness, while parallelism improves CP
 - **Ch 10**: Concurrent programs need disciplined cleanup and exception reporting.
 - **Ch 11**: Performance goals determine whether concurrency or parallelism matters.
 - **Ch 13**: Integration tests are essential for timing and coordination behavior.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_067.py` through `item_079`.

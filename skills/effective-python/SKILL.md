@@ -1,6 +1,6 @@
 ---
 name: effective-python
-description: "Knowledge base from \"Effective Python: 125 Specific Ways to Write Better Python, 3rd Edition\" by Brett Slatkin. Use when applying Pythonic idioms, function API design, iterators, dataclasses, descriptors, concurrency, robustness, performance, testing, packaging, or static typing guidance."
+description: "Python design and refactoring guidance based on Effective Python, 3rd Edition. Use when reviewing, writing, or improving Python code involving Pythonic idioms, function APIs, iterators, generators, dataclasses, descriptors, concurrency, robustness, performance, testing, packaging, or static typing."
 allowed-tools:
   - Read
   - Grep
@@ -77,7 +77,7 @@ Use `pip` and `venv` as the universal baseline when portability, minimal assumpt
 | [ch10](chapters/ch10-robustness.md) | Robustness | try blocks, assertions, context managers, tracebacks, exception chaining |
 | [ch11](chapters/ch11-performance.md) | Performance | profiling, `timeit`, native integration, startup time, zero-copy buffers |
 | [ch12](chapters/ch12-data-structures-and-algorithms.md) | Data Structures and Algorithms | sorting, `bisect`, `deque`, `heapq`, `datetime`, `decimal`, `pickle` |
-| [ch13](chapters/ch13-testing-and-debugging.md) | Testing and Debugging | `unittest`, integration tests, mocks, dependency isolation, `pdb`, `tracemalloc` |
+| [ch13](chapters/ch13-testing-and-debugging.md) | Testing and Debugging | `pytest`, `hypothesis`, fixtures, parametrization, integration tests, mocks, dependency isolation, `pdb`, `tracemalloc` |
 | [ch14](chapters/ch14-collaboration.md) | Collaboration | packages, virtualenvs, docstrings, APIs, root exceptions, warnings, typing |
 
 ## Topic Index
@@ -132,6 +132,7 @@ Use `pip` and `venv` as the universal baseline when portability, minimal assumpt
 - [glossary.md](glossary.md) - key terms with definitions
 - [patterns.md](patterns.md) - reusable techniques and design patterns
 - [cheatsheet.md](cheatsheet.md) - quick decision tables
+- [Official example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) - upstream examples from Brett Slatkin's `effectivepython` repository; consult when a concrete book-aligned code sample is useful.
 
 ---
 

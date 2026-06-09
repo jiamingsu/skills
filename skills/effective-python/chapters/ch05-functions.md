@@ -62,3 +62,6 @@ Function APIs are where Python code becomes understandable or brittle; make call
 - **Ch 1**: Helper functions are the antidote to expression complexity.
 - **Ch 7**: Classes are often better once callable state grows.
 - **Ch 10**: Exception strategy and cleanup patterns define robust function APIs.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_030.py` through `item_039.py`.

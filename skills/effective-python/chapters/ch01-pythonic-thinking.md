@@ -52,3 +52,6 @@ Write Python in the style the language rewards: explicit, readable, simple, and 
 - **Ch 13**: Tests compensate for Python's runtime error model.
 - **Ch 14**: Static typing and linters add collaboration-time safety.
 - **Ch 5**: Helper functions and argument clarity turn Pythonic style into API design.
+
+## Official Examples
+- [Effective Python example code](https://github.com/bslatkin/effectivepython/tree/main/example_code) covers this chapter in `item_001.py` through `item_009.py`.
